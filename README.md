@@ -6,6 +6,10 @@
 
 [下载 v0.6.6 Mac 安装包](./OneClickJianying-Dynamic-mac.zip?raw=true)
 
+[下载 Windows 预览版](./OneClickJianying-Dynamic-Windows.zip?raw=true) · [Windows 使用说明](./Windows/README.md)
+
+Windows 版支持本地配乐导出 MP4、生成供剪映导入的循环视频和 SRT，以及生成可编辑的本地草稿（预览）。解压后先运行 Setup-Windows.cmd，再双击 Start.cmd。
+
 1. 双击解压 ZIP，把 `OneClickJianyingDynamic.app` 拖到「应用程序」，再双击打开。安装包适用于 **Apple 芯片 Mac（M 系列）、macOS 14 或更新版本**。预编译版无需安装 Xcode、Homebrew 或 FFmpeg。
 2. 如果 macOS 因开发者身份阻止打开，本版采用临时签名。确认安装包来自本仓库后，按 Apple 的说明在「系统设置」→「隐私与安全性」对这个 App 选择「仍要打开」。[Apple 支持](https://support.apple.com/zh-cn/102445)
 3. 在「系统设置」→「隐私与安全性」→「辅助功能」中，开启「剪映一键出片动态版」，让它能操作剪映。授权后如果仍提示未授权，退出并重新打开小工具。
